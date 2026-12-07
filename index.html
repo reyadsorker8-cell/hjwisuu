@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>atikznoreix VIP NUMBER HACK</title>
+  <style>
+    :root {
+      --bg-dark: #010409;
+      --gold: #ffcc00;
+      --cyan: #00f2ff;
+      --win-color: #00ffa3;
+      --loss-color: #ff2e5b;
+    }
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      width: 100vw;
+      background: #000;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+    #bg-website {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      border: none;
+      z-index: 1;
+    }
+    .rgb-card {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      width: 240px;
+      height: 360px;
+      min-width: 180px;
+      min-height: 45px;
+      max-width: 95vw;
+      max-height: 90vh;
+      background: var(--bg-dark);
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 9999;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+      resize: both;
+    }
+    .rgb-card.minimized {
+      height: 44px !important;
+      width: 210px !important;
+      resize: none;
+    }
+    .rgb-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(var(--cyan), var(--gold), var(--win-color), var(--loss-color), var(--cyan));
+      animation: rotate-border 3.5s linear infinite;
+      z-index: 0;
+    }
+    .rgb-card::after {
+      content: '';
+      position: absolute;
+      inset: 3px;
+      background: var(--bg-dark);
+      border-radius: 15px;
+      z-index: 1;
+    }
+    @keyframes rotate-border {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .content-layer {
+      position: relative;
+      z-index: 10;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .drag-header {
+      background: rgba(0, 242, 255, 0.15);
+      border-bottom: 1px solid rgba(0, 242, 255, 0.3);
+      padding: 6px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: move;
+      user-select: none;
+      touch-action: none;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    /* হ্যাক কার্ডের কর্নারের ছোট গোলাকার ছবি */
+    .corner-avatar {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 0 6px rgba(255, 204, 0, 0.7);
+      object-fit: cover;
+      object-position: top;
+      flex-shrink: 0;
+    }
+    .drag-title {
+      font-size: 11px;
+      font-weight: 900;
+      color: var(--cyan);
+      letter-spacing: 0.5px;
+    }
+    .control-btns {
+      display: flex;
+      gap: 5px;
+    }
+    .ctrl-btn {
+      background: var(--cyan);
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      width: 22px;
+      height: 22px;
+      font-weight: 900;
+      font-size: 14px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .page-wrapper {
+      flex-grow: 1;
+      width: 100%;
+      position: relative;
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+    /* লগইন পেজ ও ওপরের ছোট গোলাকার ছবি */
+    #login-page {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 18px 10px 15px;
+      height: 100%;
+      box-sizing: border-box;
+    }
+    .profile-pic {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 2px solid var(--cyan);
+      box-shadow: 0 0 12px var(--cyan);
+      object-fit: cover;
+      object-position: top;
+      margin-bottom: 8px;
+    }
+    .brand-name {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--cyan);
+      text-shadow: 0 0 8px var(--cyan);
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .pass-input {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--cyan);
+      padding: 8px 12px;
+      border-radius: 10px;
+      color: #fff;
+      text-align: center;
+      width: 80%;
+      font-size: 13px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    .login-btn {
+      background: var(--cyan);
+      color: #000;
+      padding: 8px 35px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      box-shadow: 0 0 15px var(--cyan);
+    }
+    #main-content {
+      display: none;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+    }
+    .top-section {
+      padding: 8px 8px 4px;
+      text-align: center;
+    }
+    #top-period {
+      font-size: 11px;
+      font-weight: bold;
+      font-family: monospace;
+      color: #ccc;
+    }
+    #sig-display {
+      font-size: 34px;
+      font-weight: 900;
+      color: var(--gold);
+      text-shadow: 0 0 15px var(--gold);
+      line-height: 1.1;
+      margin: 2px 0;
+    }
+    .lucky-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin: 4px 0;
+    }
+    .lucky-num {
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--gold);
+      background: rgba(255, 204, 0, 0.1);
+    }
+    .timer-box {
+      font-size: 12px;
+      font-weight: bold;
+      color: var(--cyan);
+      margin-top: 4px;
+      background: rgba(0, 242, 255, 0.1);
+      padding: 2px 14px;
+      border-radius: 50px;
+      border: 1px solid var(--cyan);
+      display: inline-block;
+    }
+    .stats-container {
+      margin: 6px 8px;
+      text-align: center;
+    }
+    #accuracy-val {
+      color: #00ffa3;
+      font-size: 10px;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+    .count-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 3px;
+      font-size: 9px;
+      font-weight: bold;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 5px;
+      border-radius: 8px;
+    }
+    .history-section {
+      flex-grow: 1;
+      overflow-y: auto;
+      margin: 2px 8px 8px;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      position: relative;
+    }
+    .log-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10px;
+    }
+    .log-table th {
+      position: sticky;
+      top: 0;
+      background: #0d1117;
+      color: var(--cyan);
+      padding: 5px 2px;
+      font-size: 8px;
+    }
+    .log-table td {
+      padding: 5px 2px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    }
+    .win { color: var(--win-color) !important; font-weight: 800; }
+    .loss { color: var(--loss-color) !important; font-weight: 800; }
+    .jackpot { color: var(--gold) !important; font-weight: 900; }
+    #status-popup {
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0);
+      font-size: 26px;
+      font-weight: 900;
+      z-index: 100;
+      pointer-events: none;
+      transition: 0.3s;
+      text-align: center;
+      width: 100%;
+    }
+    .pop-active {
+      transform: translate(-50%, -50%) scale(1.1) !important;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="bg-website" src="https://dkwin10.com/#/register?invitationCode=411522198177"></iframe>
+
+  <div class="rgb-card" id="floating-hack">
+    <div class="content-layer">
+      <div class="drag-header" id="drag-handle">
+        <div class="header-left">
+          <!-- হ্যাক কার্ডের কর্নারের ছবি: এখানে আপনার ছবির লিংক বসান -->
+          <img src="YOUR_DIRECT_IMAGE_LINK_HERE" id="corner-avatar" class="corner-avatar" alt="Owner">
+          <span class="drag-title">atikznoreix VIP</span>
+        </div>
+        <div class="control-btns">
+          <button class="ctrl-btn" onclick="scaleBox(-0.1)" title="ছোট করুন">−</button>
+          <button class="ctrl-btn" onclick="scaleBox(0.1)" title="বড় করুন">+</button>
+          <button class="ctrl-btn" id="min-btn" onclick="toggleMinimize()" title="মিনিমাইজ">_</button>
+        </div>
+      </div>
+
+      <div class="page-wrapper" id="hack-body">
+        <!-- লগইন পেজ: ওপরে ছোট গোলাকার ছবি -->
+        <div id="login-page">
+          <img src="YOUR_DIRECT_IMAGE_LINK_HERE" id="user-avatar" class="profile-pic" alt="Profile">
+          <div class="brand-name">atikznoreix NUMBER HACK</div>
+          <input type="password" id="pass-input" class="pass-input" placeholder="Password">
+          <button class="login-btn" onclick="checkPass()">LOGIN</button>
+        </div>
+
+        <div id="main-content">
+          <div class="top-section">
+            <div id="top-period">PERIOD: loading...</div>
+            <div id="sig-display">WAIT</div>
+            <div class="lucky-row">
+              <div id="n1" class="lucky-num">-</div>
+              <div id="n2" class="lucky-num">-</div>
+            </div>
+            <div class="timer-box" id="timer-display">00:30</div>
+          </div>
+
+          <div class="stats-container">
+            <div id="accuracy-val">ACCURACY: 100%</div>
+            <div class="count-grid">
+              <div style="color:var(--win-color)">WIN: <span id="w-cnt">0</span></div>
+              <div style="color:var(--loss-color)">LOSS: <span id="l-cnt">0</span></div>
+              <div style="color:var(--gold)">JACK: <span id="j
